@@ -1,6 +1,12 @@
 // Copyright (c) 2024 Open Navigation LLC
 // Copyright (c) 2024 Alberto J. Tudela Roldán
 //
+// This file has been modified from the original navigation2 "main" branch
+// source to build against the ROS 2 Jazzy API surface (nav2_util instead of
+// nav2_ros_common, and this port's FollowingServer members and signatures)
+// and to use a self-contained FollowObject action instead of nav2_msgs.
+// See README.md for details.
+//
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
 // You may obtain a copy of the License at
